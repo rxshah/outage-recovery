@@ -1,0 +1,20 @@
+{
+  "name": "outage-recovery",
+  "displayName": "Outage recovery",
+  "version": "1.0.0",
+  "description": "Finds routines missed in a Grok Bot outage window and recovers what was missed.",
+  "author": {
+    "name": "Rushabh Shah"
+  },
+  "homepage": "https://github.com/rxshah/outage-recovery",
+  "repository": "https://github.com/rxshah/outage-recovery",
+  "license": "MIT",
+  "keywords": [
+    "outage-recovery",
+    "grok-bot",
+    "outage",
+    "recovery"
+  ],
+  "category": "productivity",
+  "skills": "./skills/"
+}

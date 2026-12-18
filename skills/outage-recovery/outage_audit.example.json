@@ -1,0 +1,33 @@
+{
+  "_note": "Copy to outage_audit.local.json (gitignored), next to outage_audit.py. Placeholders only.",
+  "gap_minutes": 10,
+  "grace_minutes": 5,
+  "health_timeout_seconds": 20,
+  "log_sources": [
+    {
+      "path": "/srv/example-watch/watcher.log",
+      "error": "Circuit breaker is OPEN|(?i:timeout)",
+      "success": "poll ok"
+    }
+  ],
+  "health_commands": [
+    "/srv/example-watch/health.sh"
+  ],
+  "expected_outputs": [
+    {
+      "bot": "Example bot",
+      "routine": "daily-batch",
+      "kind": "mtime",
+      "glob": "/srv/example-bot/out/batch-*",
+      "cron": "0 17 * * *"
+    },
+    {
+      "bot": "Example bot",
+      "routine": "daily-batch-log",
+      "kind": "log",
+      "path": "/srv/example-bot/batch.log",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}) batch ok",
+      "cron": "0 17 * * *"
+    }
+  ]
+}
